@@ -10,6 +10,7 @@ This repository is an elegant [Minecraft](https://minecraft.net/) mod template f
 * An automatically generated changelog found under `CHANGELOG.md`
 * Contribution guidelines found under `.github/CONTRIBUTING.md` with an accompanied [Code of Conduct](https://www.contributor-covenant.org/) found under `.github/CODE_OF_CONDUCT.md`
 * Security Policy found under `.github/SECURITY.md`
+* Custom [issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) using intuitive forms and example contacts
 * Custom [labels](https://github.com/axieum/fabric-example-mod/labels) to help triage issues, discussions and pull requests
   * `assets`, `build`, `ci`, `documentation` and `i18n`
 
