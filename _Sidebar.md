@@ -1,4 +1,4 @@
-[Home](wiki)
+[Home](/axieum/fabric-example-mod/wiki)
 
 ### Documentation
 
