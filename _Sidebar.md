@@ -5,6 +5,7 @@
 * [README](wiki/README.md)
 * [Contribution Guidelines](wiki/Contribution-Guidelines)
 * [Security Policy](wiki/Security-Policy)
+* [Issue Templates](wiki/Issue-Templates)
 * [Triage](wiki/Triage)
 
 ### Code Quality
