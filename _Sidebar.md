@@ -3,30 +3,30 @@
 ### Documentation
 
 * [README](README.md)
-* [Contribution Guidelines](Contribution-Guidelines)
-* [Security Policy](Security-Policy)
-* [Issue Templates](Issue-Templates)
-* [Triage](Triage)
+* [Contribution Guidelines](contribution-guidelines)
+* [Security Policy](security-policy)
+* [Issue Templates](issue-templates)
+* [Triage](triage)
 
 ### Code Quality
 
-* [Checkstyle](Checkstyle)
-* [EditorConfig](EditorConfig)
-* [JetBrains Annotations](JetBrains-Annotations)
-* [JUnit](JUnit)
+* [Checkstyle](checkstyle)
+* [EditorConfig](editorConfig)
+* [JetBrains Annotations](jetBrains-annotations)
+* [JUnit](junit)
 
 ### Build
 
-* [Configuration](Build)
-* [Multi-projects](Multi-projects)
+* [Configuration](build)
+* [Multi-projects](multi-projects)
 
 ### CI/CD
 
-* [Workflows](Workflows)
-* [Deployment](Deployment)
+* [Workflows](workflows)
+* [Deployment](deployment)
 
 #### Upload
 
-* [CurseForge](CurseForge)
-* [Modrinth](Modrinth)
-* [GitHub Packages](GitHub-Packages)
+* [CurseForge](curseforge)
+* [Modrinth](modrinth)
+* [GitHub Packages](gitHub-packages)
