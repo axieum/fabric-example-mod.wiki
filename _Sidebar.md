@@ -2,31 +2,31 @@
 
 ### Documentation
 
-* [README](wiki/README.md)
+* [README](README.md)
 * [Contribution Guidelines](Contribution-Guidelines)
-* [Security Policy](wiki/Security-Policy)
-* [Issue Templates](wiki/Issue-Templates)
-* [Triage](wiki/Triage)
+* [Security Policy](Security-Policy)
+* [Issue Templates](Issue-Templates)
+* [Triage](Triage)
 
 ### Code Quality
 
-* [Checkstyle](wiki/Checkstyle)
-* [EditorConfig](wiki/EditorConfig)
-* [JetBrains Annotations](wiki/JetBrains-Annotations)
-* [JUnit](wiki/JUnit)
+* [Checkstyle](Checkstyle)
+* [EditorConfig](EditorConfig)
+* [JetBrains Annotations](JetBrains-Annotations)
+* [JUnit](JUnit)
 
 ### Build
 
-* [Configuration](wiki/Build)
-* [Multi-projects](wiki/Multi-projects)
+* [Configuration](Build)
+* [Multi-projects](Multi-projects)
 
 ### CI/CD
 
-* [Workflows](wiki/Workflows)
-* [Deployment](wiki/Deployment)
+* [Workflows](Workflows)
+* [Deployment](Deployment)
 
 #### Upload
 
-* [CurseForge](wiki/CurseForge)
-* [Modrinth](wiki/Modrinth)
-* [GitHub Packages](wiki/GitHub-Packages)
+* [CurseForge](CurseForge)
+* [Modrinth](Modrinth)
+* [GitHub Packages](GitHub-Packages)
