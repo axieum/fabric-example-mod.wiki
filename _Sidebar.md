@@ -1,32 +1,33 @@
-[Home](/axieum/fabric-example-mod/wiki)
+[[Home]]  
+[[Getting Started]]  
 
 ### Documentation
 
-* [README](README.md)
-* [Contribution Guidelines](contribution-guidelines)
-* [Security Policy](security-policy)
-* [Issue Templates](issue-templates)
-* [Triage](triage)
+[[README|README.md]]  
+[[Contribution Guidelines]]  
+[[Security Policy]]  
+[[Issue Templates]]  
+[[Triage]]  
 
 ### Code Quality
 
-* [Checkstyle](checkstyle)
-* [EditorConfig](editorconfig)
-* [JetBrains Annotations](jetbrains-annotations)
-* [JUnit](junit)
+[[Checkstyle]]  
+[[EditorConfig]]  
+[[JetBrains Annotations]]  
+[[JUnit]]  
 
 ### Build
 
-* [Configuration](build)
-* [Multi-projects](multi-projects)
+[[Configuration|build]]  
+[[Multi-projects]]  
 
 ### CI/CD
 
-* [Workflows](workflows)
-* [Deployment](deployment)
+[[Workflows]]  
+[[Deployment]]  
 
 #### Upload
 
-* [CurseForge](curseforge)
-* [Modrinth](modrinth)
-* [GitHub Packages](gitHub-packages)
+[[CurseForge]]  
+[[Modrinth]]  
+[[GitHub Packages]]  
