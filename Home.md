@@ -1,3 +1,5 @@
+> ⚠️ **These wiki pages are a work-in-progress, please check back later!**
+
 ## About
 
 This repository is an elegant [Minecraft](https://minecraft.net/) mod template for the [Fabric](https://fabricmc.net/) mod loader. It equips mod developers with the various tools and pipelines necessary for smooth development, change management and continuous deployments!
