@@ -11,8 +11,8 @@
 ### Code Quality
 
 * [Checkstyle](checkstyle)
-* [EditorConfig](editorConfig)
-* [JetBrains Annotations](jetBrains-annotations)
+* [EditorConfig](editorconfig)
+* [JetBrains Annotations](jetbrains-annotations)
 * [JUnit](junit)
 
 ### Build
