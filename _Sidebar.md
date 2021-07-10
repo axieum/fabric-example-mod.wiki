@@ -20,6 +20,7 @@
 
 [[Configuration|build]]  
 [[Multi-projects]]  
+[[Upgrade Gradle Wrapper]]  
 
 ### CI/CD
 
