@@ -12,8 +12,7 @@ The following are applied automatically to pull requests via [Labeler](https://g
 
 For changes to mod assets, excluding language files (see [`i18n`](#i18n)):
 
-- `**/assets/**/*`
-- `!**/assets/*/lang/*`
+- `any: ['**/assets/**/*', '!**/assets/*/lang/*']`
 
 #### `build`
 
@@ -34,7 +33,9 @@ For changes to Gradle, Fabric, and other build files:
 
 For changes to Continuous Integration / Continuous Delivery:
 
-- `.releaserc.yml`
+- `release-please-config.json`
+- `.github/release-please.json`
+- `any: ['.github/workflows/**/*', '!.github/workflows/build.yml']`
 - `.github/workflows/publish.yml`
 
 #### `i18n`
