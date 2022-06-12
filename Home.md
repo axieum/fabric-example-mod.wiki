@@ -38,10 +38,10 @@ This repository is an elegant [Minecraft](https://minecraft.net/) mod template f
   * With additional distributions, e.g. sources jar
   * With project dependencies
 * Publish to [GitHub Packages](https://pkg.github.com/)
-* Triggers [semantic-release](https://semantic-release.gitbook.io/) on changes to [release branches](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/maintenance-releases.md) to automate the deployment process
-  * Determines the next version (`[major].[minor].[patch]`) based on [commit messages](https://semantic-release.gitbook.io/semantic-release/#how-does-it-work) and updates `gradle.properties`
+* Triggers [googleapis/release-please](https://github.com/googleapis/release-please) on changes to [release branches](https://github.com/axieum/fabric-example-mod/blob/main/.github/CONTRIBUTING.md#continuous-integration--deployment-cicd) to automate the deployment process
+  * Determines the next version (`[major].[minor].[patch]`) based on [commit messages](https://github.com/googleapis/release-please#how-should-i-write-my-commits) and updates `gradle.properties`
   * Generates/updates the `CHANGELOG.md`
-  * Runs `gradle publish` which in turns uploads to [CurseForge](https://www.curseforge.com/minecraft), [Modrinth](https://modrinth.com/), and [GitHub Packages](https://pkg.github.com/)
+  * Runs `gradle publish` which in turn uploads to [CurseForge](https://www.curseforge.com/minecraft), [Modrinth](https://modrinth.com/), and [GitHub Packages](https://pkg.github.com/)
   * Publishes to [GitHub Releases](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/about-releases)
 
 #### Code Quality
